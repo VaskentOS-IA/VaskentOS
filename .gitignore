@@ -1,0 +1,26 @@
+# Objetos compilados
+obj/
+*.o
+
+# Binarios generados
+bin/
+*.bin
+*.img
+*.iso
+
+# Logs
+*.log
+
+# Capturas
+*.ppm
+*.png
+
+# Configuración de Visual Studio Code
+.vscode/
+
+# Archivos temporales
+*.tmp
+*.cache
+
+# Compilaciones de Limine
+iso/boot/vaskentos.bin
